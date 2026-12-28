@@ -5,7 +5,7 @@ load_dotenv()
 
 client = Groq()
 response = client.chat.completions.create(
-    model="llama3-8b-8192",
+    model="openai/gpt-oss-120b",
     messages=[{"role": "user", "content": "Say hello in one sentence."}],
 )
 print(response.choices[0].message.content)
