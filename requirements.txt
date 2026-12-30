@@ -1,5 +1,7 @@
 groq
 python-dotenv
+sentence-transformers
+chromadb
 sentence-transformers 
 numpy 
 pypdf
